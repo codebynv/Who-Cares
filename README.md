@@ -27,3 +27,13 @@ Use this sandbox to rehearse Git operations without risking a production project
 - Delete temporary branches after confirming the experiment is complete.
 
 Keep credentials, personal tokens, and generated build folders out of this repository.
+
+## Safe experiment reset
+
+For experiments that change Git configuration or repository state, keep a known-good recovery point:
+
+- Check the active branch and working tree with `git status` before starting.
+- Save unfinished work before switching branches or resetting files.
+- Prefer reverting a specific experimental commit over rewriting shared history.
+- Review the staged patch with `git diff --cached` before creating the commit.
+- After the experiment, confirm the branch and working tree are in the expected state.
