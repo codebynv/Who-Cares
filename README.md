@@ -37,3 +37,13 @@ For experiments that change Git configuration or repository state, keep a known-
 - Prefer reverting a specific experimental commit over rewriting shared history.
 - Review the staged patch with `git diff --cached` before creating the commit.
 - After the experiment, confirm the branch and working tree are in the expected state.
+
+## Small-change review checklist
+
+Before considering an experiment complete:
+
+- Keep one learning objective per change so the diff is easy to understand.
+- Compare the working tree before and after the experiment with `git diff`.
+- Check that temporary files and editor settings have not been added accidentally.
+- Write down the command or steps needed to reproduce the result.
+- If the experiment fails, record what was learned without hiding the failed attempt.
