@@ -47,3 +47,7 @@ Before considering an experiment complete:
 - Check that temporary files and editor settings have not been added accidentally.
 - Write down the command or steps needed to reproduce the result.
 - If the experiment fails, record what was learned without hiding the failed attempt.
+
+## Experiment log template
+
+For each experiment, record the goal, starting branch, commands used, expected result, actual result, and cleanup performed. A short record makes it easier to repeat useful exercises and understand mistakes later.
