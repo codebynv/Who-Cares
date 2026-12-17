@@ -55,3 +55,7 @@ For each experiment, record the goal, starting branch, commands used, expected r
 ## Branch recovery practice
 
 Practice recovery on a disposable branch: create a temporary change, inspect the commit history, and use `git revert` to undo the change without rewriting shared history. Compare the resulting history with a reset-based workflow and note when each approach is appropriate.
+
+## Branch recovery practice
+
+Practice recovery on a disposable branch: create a temporary change, inspect the commit history, and use `git revert` to undo the change without rewriting shared history. Compare the resulting history with a reset-based workflow and note when each approach is appropriate.
