@@ -51,3 +51,7 @@ Before considering an experiment complete:
 ## Experiment log template
 
 For each experiment, record the goal, starting branch, commands used, expected result, actual result, and cleanup performed. A short record makes it easier to repeat useful exercises and understand mistakes later.
+
+## Branch recovery practice
+
+Practice recovery on a disposable branch: create a temporary change, inspect the commit history, and use `git revert` to undo the change without rewriting shared history. Compare the resulting history with a reset-based workflow and note when each approach is appropriate.
