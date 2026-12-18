@@ -59,3 +59,7 @@ Practice recovery on a disposable branch: create a temporary change, inspect the
 ## Branch recovery practice
 
 Practice recovery on a disposable branch: create a temporary change, inspect the commit history, and use `git revert` to undo the change without rewriting shared history. Compare the resulting history with a reset-based workflow and note when each approach is appropriate.
+
+## Commit message quality
+
+A useful commit message explains the intent of a change. Keep the subject concise, start with an action, and add a short body when the reason or trade-off is not obvious from the diff. Avoid messages such as `update` or `changes` that provide no review context.
