@@ -63,3 +63,13 @@ Practice recovery on a disposable branch: create a temporary change, inspect the
 ## Commit message quality
 
 A useful commit message explains the intent of a change. Keep the subject concise, start with an action, and add a short body when the reason or trade-off is not obvious from the diff. Avoid messages such as `update` or `changes` that provide no review context.
+
+## Commit provenance checklist
+
+When documenting a learning change, capture enough context to understand it later:
+
+- Record the repository state and branch before the change.
+- Note the exact files intentionally included in the commit.
+- Summarize the reason for the change in the commit body when the title is not sufficient.
+- Keep generated artifacts separate from source notes unless they are part of the exercise.
+- Revisit the commit history after a session to identify repeated mistakes or useful patterns.
