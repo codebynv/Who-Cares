@@ -73,3 +73,14 @@ When documenting a learning change, capture enough context to understand it late
 - Summarize the reason for the change in the commit body when the title is not sufficient.
 - Keep generated artifacts separate from source notes unless they are part of the exercise.
 - Revisit the commit history after a session to identify repeated mistakes or useful patterns.
+
+## Merge conflict rehearsal
+
+Use a disposable branch to understand how Git handles competing edits:
+
+- Create two branches from the same starting commit.
+- Edit the same small section differently on each branch.
+- Merge one branch, then inspect the conflict markers in the other merge.
+- Resolve the file by preserving the intended meaning rather than choosing a side blindly.
+- Run `git diff` and inspect the final file before staging the resolution.
+- Complete the merge and review the resulting history to understand the merge commit.
