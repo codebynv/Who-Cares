@@ -84,3 +84,14 @@ Use a disposable branch to understand how Git handles competing edits:
 - Resolve the file by preserving the intended meaning rather than choosing a side blindly.
 - Run `git diff` and inspect the final file before staging the resolution.
 - Complete the merge and review the resulting history to understand the merge commit.
+
+## Rebase safety exercise
+
+Practice rebasing only on a disposable branch:
+
+- Create a feature branch and make two small, separate commits.
+- Add a new commit to the base branch to simulate parallel work.
+- Rebase the feature branch and inspect how its commit history changes.
+- Resolve any conflict deliberately and verify the resulting file contents.
+- Use `git log --oneline --graph` to compare the history before and after.
+- Avoid rewriting a branch that other contributors are already using.
