@@ -95,3 +95,8 @@ Practice rebasing only on a disposable branch:
 - Resolve any conflict deliberately and verify the resulting file contents.
 - Use `git log --oneline --graph` to compare the history before and after.
 - Avoid rewriting a branch that other contributors are already using.
+
+
+## Git Reflog Recovery Drill
+
+Practice recovering a commit or branch after an accidental reset or deletion. Record the starting branch, create a disposable change, move the reference, inspect `git reflog`, and restore the intended commit. Verify the recovered history before continuing; use a temporary branch for recovery rather than rewriting shared history.
