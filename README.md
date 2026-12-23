@@ -100,3 +100,8 @@ Practice rebasing only on a disposable branch:
 ## Git Reflog Recovery Drill
 
 Practice recovering a commit or branch after an accidental reset or deletion. Record the starting branch, create a disposable change, move the reference, inspect `git reflog`, and restore the intended commit. Verify the recovered history before continuing; use a temporary branch for recovery rather than rewriting shared history.
+
+
+## Branch Naming and Cleanup
+
+Use short, descriptive branch names that identify the work area, such as `fix/login-validation` or `docs/setup-guide`. Keep branches focused on one change, delete merged local and remote branches after confirming the merge, and avoid reusing a branch name for unrelated work.
