@@ -105,3 +105,8 @@ Practice recovering a commit or branch after an accidental reset or deletion. Re
 ## Branch Naming and Cleanup
 
 Use short, descriptive branch names that identify the work area, such as `fix/login-validation` or `docs/setup-guide`. Keep branches focused on one change, delete merged local and remote branches after confirming the merge, and avoid reusing a branch name for unrelated work.
+
+
+## Git Bisect Investigation
+
+Use `git bisect` to locate the commit that introduced a regression. Start from a known-bad revision and a known-good revision, test each suggested midpoint, and mark it good or bad until the range is narrowed. Record the reproducing steps and the first failing commit so the issue can be fixed and regression-tested.
