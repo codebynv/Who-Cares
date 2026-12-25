@@ -110,3 +110,8 @@ Use short, descriptive branch names that identify the work area, such as `fix/lo
 ## Git Bisect Investigation
 
 Use `git bisect` to locate the commit that introduced a regression. Start from a known-bad revision and a known-good revision, test each suggested midpoint, and mark it good or bad until the range is narrowed. Record the reproducing steps and the first failing commit so the issue can be fixed and regression-tested.
+
+
+## Cherry-Pick Conflict Recovery
+
+When a cherry-pick conflicts, inspect the conflicted files and understand both versions before editing. Resolve only the intended conflict, run the relevant checks, and continue with `git cherry-pick --continue`. If the change should be abandoned, use `git cherry-pick --abort` and verify the branch is back in its expected state.
