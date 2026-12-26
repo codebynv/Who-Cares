@@ -115,3 +115,8 @@ Use `git bisect` to locate the commit that introduced a regression. Start from a
 ## Cherry-Pick Conflict Recovery
 
 When a cherry-pick conflicts, inspect the conflicted files and understand both versions before editing. Resolve only the intended conflict, run the relevant checks, and continue with `git cherry-pick --continue`. If the change should be abandoned, use `git cherry-pick --abort` and verify the branch is back in its expected state.
+
+
+## Interactive Rebase Safety
+
+Use interactive rebase to clean up a local feature branch before sharing it. Review the todo list carefully, preserve the intent of each commit when reordering or squashing, and avoid rewriting commits that others may already depend on. If a rebase becomes confusing, use `git rebase --abort` and restart from a known state.
