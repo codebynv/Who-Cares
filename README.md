@@ -120,3 +120,8 @@ When a cherry-pick conflicts, inspect the conflicted files and understand both v
 ## Interactive Rebase Safety
 
 Use interactive rebase to clean up a local feature branch before sharing it. Review the todo list carefully, preserve the intent of each commit when reordering or squashing, and avoid rewriting commits that others may already depend on. If a rebase becomes confusing, use `git rebase --abort` and restart from a known state.
+
+
+## Tag Creation and Verification
+
+Use annotated tags for releases that need a message and traceable metadata. Before publishing a tag, confirm it points to the intended commit and follows the repository's naming convention. After pushing, verify the remote tag resolves to the same commit so release references remain reliable.
