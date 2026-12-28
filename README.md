@@ -125,3 +125,8 @@ Use interactive rebase to clean up a local feature branch before sharing it. Rev
 ## Tag Creation and Verification
 
 Use annotated tags for releases that need a message and traceable metadata. Before publishing a tag, confirm it points to the intended commit and follows the repository's naming convention. After pushing, verify the remote tag resolves to the same commit so release references remain reliable.
+
+
+## Detached HEAD Recovery
+
+A detached HEAD means the repository is checked out at a commit rather than a branch. Before switching away, preserve any new work by creating a branch with `git switch -c <branch-name>`. If commits were already created, locate them with `git reflog` and attach them to a branch before they become difficult to find.
