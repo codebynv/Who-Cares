@@ -130,3 +130,8 @@ Use annotated tags for releases that need a message and traceable metadata. Befo
 ## Detached HEAD Recovery
 
 A detached HEAD means the repository is checked out at a commit rather than a branch. Before switching away, preserve any new work by creating a branch with `git switch -c <branch-name>`. If commits were already created, locate them with `git reflog` and attach them to a branch before they become difficult to find.
+
+
+## Reflog-Based Branch Recovery
+
+Use `git reflog` to inspect recent movements of `HEAD` when a branch tip or commit seems to have disappeared after a reset, rebase, or branch operation. Identify the correct commit by its message and history, then create a recovery branch with `git branch <recovery-name> <commit>`. Verify the recovered files before continuing; reflog entries are local and can expire.
