@@ -135,3 +135,8 @@ A detached HEAD means the repository is checked out at a commit rather than a br
 ## Reflog-Based Branch Recovery
 
 Use `git reflog` to inspect recent movements of `HEAD` when a branch tip or commit seems to have disappeared after a reset, rebase, or branch operation. Identify the correct commit by its message and history, then create a recovery branch with `git branch <recovery-name> <commit>`. Verify the recovered files before continuing; reflog entries are local and can expire.
+
+
+## Git Worktree Basics
+
+Use `git worktree` when you need to work on two branches at the same time without repeatedly switching the main working directory. Create a worktree with a separate path and branch, confirm which branch is checked out in each directory, and remove the extra worktree after its work is complete. Avoid deleting a worktree directory manually before pruning its Git metadata.
