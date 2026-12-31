@@ -145,3 +145,8 @@ Use `git worktree` when you need to work on two branches at the same time withou
 ## Bisect Log and Reproduction Notes
 
 When using `git bisect`, keep a short record of each tested revision and whether it is good, bad, or untestable. Save the exact reproduction command and environment assumptions so another developer can confirm the result. If a midpoint cannot be tested, mark it skipped and explain why rather than assigning a guess.
+
+
+## Release Tag Cleanup
+
+Before deleting an obsolete tag, confirm whether it is referenced by a release, deployment, or downstream automation. Prefer moving or correcting a tag only with team coordination, and communicate any change to published references. Verify both local and remote tag lists after cleanup.
