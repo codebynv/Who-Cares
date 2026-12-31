@@ -140,3 +140,8 @@ Use `git reflog` to inspect recent movements of `HEAD` when a branch tip or comm
 ## Git Worktree Basics
 
 Use `git worktree` when you need to work on two branches at the same time without repeatedly switching the main working directory. Create a worktree with a separate path and branch, confirm which branch is checked out in each directory, and remove the extra worktree after its work is complete. Avoid deleting a worktree directory manually before pruning its Git metadata.
+
+
+## Bisect Log and Reproduction Notes
+
+When using `git bisect`, keep a short record of each tested revision and whether it is good, bad, or untestable. Save the exact reproduction command and environment assumptions so another developer can confirm the result. If a midpoint cannot be tested, mark it skipped and explain why rather than assigning a guess.
