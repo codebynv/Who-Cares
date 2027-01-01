@@ -150,3 +150,8 @@ When using `git bisect`, keep a short record of each tested revision and whether
 ## Release Tag Cleanup
 
 Before deleting an obsolete tag, confirm whether it is referenced by a release, deployment, or downstream automation. Prefer moving or correcting a tag only with team coordination, and communicate any change to published references. Verify both local and remote tag lists after cleanup.
+
+
+## Worktree Pruning and Maintenance
+
+After removing a linked worktree, run `git worktree prune` if stale metadata remains. Before pruning, inspect `git worktree list` and confirm that no active worktree contains uncommitted changes. Keep worktree paths documented when multiple contributors share a repository so cleanup does not affect another developer's workspace.
